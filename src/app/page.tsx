@@ -1,103 +1,156 @@
-import Image from "next/image";
+'use client'
 
-export default function Home() {
+import React from 'react'
+
+import Copy from './components/copy'
+
+import { ReactLenis } from "lenis/react"
+
+
+function page() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+      <ReactLenis root>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
-  );
+          <div>
+            <nav>
+              <div className="col">
+                <div className="sub-col">
+                  <span>Greyloom</span>
+                </div>
+                <div className="sub-col">
+                  <span>Home</span>
+                  <span>Projects</span>
+                  <span>About</span>
+                  <span>Lab</span>
+                </div>
+              </div>
+              <div className="col">
+                <span>Let's talk</span>
+              </div>
+            </nav>
+        
+            <section className="hero">
+              <div className="hero-img">
+                <img src="/assets/image-3.jpg" alt="" />
+              </div>
+
+              <div className="header">
+                <Copy delay={0.5}>
+                  <h1>We craft identities and experiences for the bold</h1>
+                </Copy>
+              </div>
+            </section>
+
+
+            <section className="about">
+              <Copy>
+                <span>
+                  Design and Strategy for the Vision-Driven
+                </span>
+              </Copy>
+
+              <div className="header">
+                <Copy>
+                  <h1>
+                    We partner with founders, inovators, and change-makers to shape
+                    brands that resonate. Frm first lines of code to global launches,
+                    we bring focus, elegance, and intent to every stage
+                  </h1>
+                </Copy>
+              </div>
+            </section>
+
+
+            <section className='about-img'>
+              <img src="/assets/image-2.jpg" alt="" />
+            </section>
+
+
+            <section className='story'>
+              <div className="col">
+                <Copy>
+                  <h1>The Story Behind <br /> our Stillness</h1>
+                </Copy>
+              </div>
+              <div className="col">
+                <Copy>
+                  <p>
+                    JavaScript has evolved far beyond its browser origins, now powering full-stack applications and backend services alike. 
+                    Learning the core principles such as closures, promises, and async programming builds a solid foundation for advanced topics. 
+                    As you grow, you’ll notice that TypeScript enhances JavaScript by adding strong typing and scalability. 
+                    This combination allows developers to catch errors early and write maintainable code. 
+                    Together, they form one of the most versatile toolsets in modern web development.
+                  </p>
+
+                  <p>
+                    Understanding the Document Object Model (DOM) is key to mastering how web pages function. 
+                    It represents the structure of a webpage, allowing JavaScript to dynamically update content, styles, and behavior. 
+                    Through DOM manipulation, developers can create interactive experiences without reloading pages. 
+                    Events such as clicks and keypresses give users real-time control over applications. 
+                    Mastering this concept bridges the gap between static pages and dynamic interfaces.
+                  </p>
+
+                  <p>
+                    For backend developers transitioning to the frontend world, learning HTML and CSS is a valuable investment. 
+                    HTML provides the structure for your content, while CSS brings it to life with color, layout, and animation. 
+                    A strong grasp of both helps you understand how frontend code interacts with APIs and servers. 
+                    Even basic knowledge of responsive design principles can dramatically improve your collaboration with UI teams. 
+                    Ultimately, full-stack understanding makes you more adaptable and efficient across projects.
+                  </p>
+
+                </Copy>
+
+              </div>
+            </section>
+
+            <section className="philosophy">
+              <Copy>
+                <span>The Thought Beneath</span>
+              </Copy>
+
+
+              <div className="header">
+                <Copy>
+                  <h1>
+                    Understanding the Document Object Model (DOM) is key to mastering how web pages function. 
+                    It represents the structure of a webpage, allowing JavaScript to dynamically update content, styles, and behavior. 
+                    Through DOM manipulation, developers can create interactive experiences without reloading pages. 
+                    Events such as clicks and keypresses give users real-time control over applications. 
+                    Mastering this concept bridges the gap between static pages and dynamic interfaces.
+                  </h1>
+
+                </Copy>
+              </div>
+            </section>
+
+            <footer>
+              <div className="col">
+                <div className="sub-col">
+                  <span>Terms & Conditions</span>
+                </div>
+                <div className="sub-col">
+                  <Copy>
+                  <h1>Twitter</h1>
+                  <h1>LinkedIn</h1>
+                  <h1>Instagram</h1>
+                  <h1>Awwwards</h1>
+                  <h1>Email</h1>
+
+                  </Copy>
+                </div>
+              </div>
+              <div className="col">
+                <span>Copyright Greyloom 2025</span>
+              </div>
+            </footer>
+
+
+
+          </div>
+      </ReactLenis>
+
+    
+  )
 }
+
+export default page
